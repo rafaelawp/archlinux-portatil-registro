@@ -11,7 +11,7 @@ Projeto pessoal de um sistema operacional Arch Linux portátil, desenvolvido ori
 ## As três instalações
 
 ### 1ª Instalação - Pendrive 64GB USB 3.2 (Outubro 2025 - Outubro 2026)
-- Contexto: Foi minha base e primeiro contato. Realizada de forma manual com auxílio de um professor para rodar o ambiente do (projeto Vernus)[https://github.com/rafaelawp/vernus]. O Arch Linux foi escolhido por ser leve e incentivar o contato direto com o console. Majoritariamente assisti o processo de instalação, obeservando como cada etapa funcionava.
+- Contexto: Foi minha base e primeiro contato. Realizada de forma manual com auxílio de um professor para rodar o ambiente do [projeto Vernus](https://github.com/rafaelawp/vernus). O Arch Linux foi escolhido por ser leve e incentivar o contato direto com o console. Majoritariamente assisti o processo de instalação, obeservando como cada etapa funcionava.
 - O que aprendi: Acompanhei particionamento, escolha de bootloader, ambiente gráfico, gerenciamento de pacotes (pacman e AUR) e manipulação básica de diretórios e arquivos, além de entender o papel do root e sudo.
 - Incidente e recuperação: Com o tempo, o armazenamento de 64GB ficou saturado, causando lentidões severas. Durante um desligamento demorado (com monitor já apagado), a mídia foi removida com o sistema ainda ativo, corrompendo o boot. Na necessidade de recuperar o que tinha, aprendi a realizar queries de pacotes instalados via pacman, formatar mídias e recuperar arquivos importantes a partir do Windows.
 ---------------
