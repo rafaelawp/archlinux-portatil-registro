@@ -55,4 +55,4 @@ Ao migrar da 2ª instalação para a 3ª (SSD externo), enfrentei uma falha crí
 ## Foco atual
 - Revisar serviços ativos e aplicar hardening básico (firewall local e regras de acesso).
 - Aprofundar a leitura e filtragem de logs com journalctl.
-- Manter scripts simples de backup da lista de pacotes (pacman -Qqe` / `-Qqm) e arquivos críticos.
+- Manter scripts simples de backup da lista de pacotes (pacman -Qqe / -Qqm) e arquivos críticos.
