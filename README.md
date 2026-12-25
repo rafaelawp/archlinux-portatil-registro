@@ -2,7 +2,7 @@
 
 Projeto pessoal de um sistema operacional Arch Linux portátil, desenvolvido originalmente para facilitar o ambiente de desenvolvimento do projeto Vernus (incluindo LLMs locais) sem depender do transporte diário de um notebook para o IFC. Com o tempo, o projeto virou meu laboratório prático de administração de sistemas, gerenciamento de pacotes, diagnóstico via terminal, boot/EFI e recuperação de dados.
 
-## Objetivos/
+## Objetivos
 - Ter um ambiente de desenvolvimento portátil, leve e funcional em diferentes máquinas.
 - Aprender na prática como funcionam particionamento, bootloader, serviços (systemd), permissões (root/sudo), drivers e linha de comando.
 - Desenvolver autonomia para diagnosticar falhas e recuperar arquivos sem depender de interface gráfica.
@@ -54,5 +54,5 @@ Ao migrar da 2ª instalação para a 3ª (SSD externo), enfrentei uma falha crí
 
 ## Foco atual
 - Revisar serviços ativos e aplicar hardening básico (firewall local e regras de acesso).
-- Aprofundar a leitura e filtragem de logs com `journalctl`.
-- Manter scripts simples de backup da lista de pacotes (`pacman -Qqe` / `-Qqm`) e arquivos críticos.
+- Aprofundar a leitura e filtragem de logs com journalctl.
+- Manter scripts simples de backup da lista de pacotes (pacman -Qqe` / `-Qqm) e arquivos críticos.
