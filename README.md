@@ -12,10 +12,10 @@ No folder "imagens" estão presentes registros fotográficos de alguns momentos 
 - Desenvolver autonomia para diagnosticar falhas e recuperar arquivos sem depender de interface gráfica.
 
 #### IMAGEM - medias: 
-    da esquerda para a direita ->
-      - Primeira instalação e instalador da segunda e terceira instalação (SANDISK Ultra Fit 64GB 3.2 Gen 1)
-      - Segunda instalação (Kingston DataTraveler SE9 3.2 Gen 1)
-      - Terceira instalação (Adata SU650 240Gb SATA III + UGreen Case US221)
+da esquerda para a direita ->
+    - Primeira instalação e instalador da segunda e terceira instalação (SANDISK Ultra Fit 64GB 3.2 Gen 1)
+    - Segunda instalação (Kingston DataTraveler SE9 3.2 Gen 1)
+    - Terceira instalação (Adata SU650 240Gb SATA III + UGreen Case US221)
 ---------------------
 
 ## As três instalações
@@ -26,7 +26,7 @@ No folder "imagens" estão presentes registros fotográficos de alguns momentos 
 - Incidente e recuperação: Com o tempo, o armazenamento de 64GB ficou saturado, causando lentidões severas. Durante um desligamento demorado (com monitor já apagado), a mídia foi removida com o sistema ainda ativo, corrompendo o boot. Na necessidade de recuperar o que tinha, aprendi a realizar queries de pacotes instalados via pacman, formatar mídias e recuperar arquivos importantes a partir do Windows.
 
 #### IMAGEM - primeira-versao:
-      registro do primeiro dia após a instalação, na tela de aplicativos.
+registro do primeiro dia após a instalação, na tela de aplicativos.
 ---------------
 
 ### 2ª Instalação - Pendrive 128GB USB 3.2 (Novembro 2026 - Dezembro 2026)
@@ -40,10 +40,10 @@ No folder "imagens" estão presentes registros fotográficos de alguns momentos 
 - Aprendizado: Mesmo sem resolver ou entender 100% da causa raiz de cada falha na época, cada erro semanal reforçou a leitura de logs, o uso do terminal e o entendimento de como serviços, drivers e boot se conectam.
 
 #### IMAGEM - segunda-instalacao:
-      instalação dos pacotes durante a instalação manual. Pacotes adquiridos por query no pacman do primeiro sistema + pacotes adicionais.
+instalação dos pacotes durante a instalação manual. Pacotes adquiridos por query no pacman do primeiro sistema + pacotes adicionais.
 
 #### IMAGEM - journalctl-desempenho: 
-      troubleshooting de problemas de desempenho. Após os resultados, foi decidido que seria mais interessante adquirir um SSD externo.
+troubleshooting de problemas de desempenho. Após os resultados, foi decidido que seria mais interessante adquirir um SSD externo.
 -----------------------------
 
 ### 3ª Instalação (Atual) - SSD 240GB SATA III + Case Externa (Dezembro 2026 - Atual)
@@ -52,7 +52,7 @@ No folder "imagens" estão presentes registros fotográficos de alguns momentos 
 - Status atual: Sistema estável e sem problemas críticos até o momento.
 
 #### IMAGEM - terceira-instalacao:
-      configurações da terceira instalação.
+configurações da terceira instalação.
 ----------------------
 
 ## Migração e Recuperação sem Interface Gráfica
@@ -68,7 +68,7 @@ Ao migrar da 2ª instalação para a 3ª (SSD externo), enfrentei uma falha crí
 - Aprendizado: Operar e recuperar um sistema Linux inteiro usando apenas TTY, gerenciamento de serviços (systemd), montagem de dispositivos e manipulação de arquivos via CLI.
 
 #### IMAGEM - migracao-dados:
-      processo de migração de dados da segunda para a terceira instalação, utilizando cp e rsync.
+processo de migração de dados da segunda para a terceira instalação, utilizando cp e rsync.
 --------------------
 
 ## Troubleshooting e Pesquisa
