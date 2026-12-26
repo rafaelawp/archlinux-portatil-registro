@@ -13,9 +13,10 @@ No folder "imagens" estão presentes registros fotográficos de alguns momentos 
 
 #### IMAGEM - medias: 
 da esquerda para a direita ->
-    - Primeira instalação e instalador da segunda e terceira instalação (SANDISK Ultra Fit 64GB 3.2 Gen 1)
+    -Primeira instalação e instalador da segunda e terceira instalação (SANDISK Ultra Fit 64GB 3.2 Gen 1)
     - Segunda instalação (Kingston DataTraveler SE9 3.2 Gen 1)
     - Terceira instalação (Adata SU650 240Gb SATA III + UGreen Case US221)
+    
 ---------------------
 
 ## As três instalações
@@ -27,6 +28,7 @@ da esquerda para a direita ->
 
 #### IMAGEM - primeira-versao:
 registro do primeiro dia após a instalação, na tela de aplicativos.
+
 ---------------
 
 ### 2ª Instalação - Pendrive 128GB USB 3.2 (Novembro 2026 - Dezembro 2026)
@@ -44,6 +46,7 @@ instalação dos pacotes durante a instalação manual. Pacotes adquiridos por q
 
 #### IMAGEM - journalctl-desempenho: 
 troubleshooting de problemas de desempenho. Após os resultados, foi decidido que seria mais interessante adquirir um SSD externo.
+
 -----------------------------
 
 ### 3ª Instalação (Atual) - SSD 240GB SATA III + Case Externa (Dezembro 2026 - Atual)
@@ -53,6 +56,7 @@ troubleshooting de problemas de desempenho. Após os resultados, foi decidido qu
 
 #### IMAGEM - terceira-instalacao:
 configurações da terceira instalação.
+
 ----------------------
 
 ## Migração e Recuperação sem Interface Gráfica
@@ -69,6 +73,7 @@ Ao migrar da 2ª instalação para a 3ª (SSD externo), enfrentei uma falha crí
 
 #### IMAGEM - migracao-dados:
 processo de migração de dados da segunda para a terceira instalação, utilizando cp e rsync.
+
 --------------------
 
 ## Troubleshooting e Pesquisa
