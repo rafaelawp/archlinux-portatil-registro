@@ -14,7 +14,7 @@ No folder "imagens" estão presentes registros fotográficos de alguns momentos 
 #### IMAGEM - medias: 
 da esquerda para a direita ->
 
--Primeira instalação e instalador da segunda e terceira instalação (SANDISK Ultra Fit 64GB 3.2 Gen 1)
+- Primeira instalação e instalador da segunda e terceira instalação (SANDISK Ultra Fit 64GB 3.2 Gen 1)
 - Segunda instalação (Kingston DataTraveler SE9 3.2 Gen 1)
 - Terceira instalação (Adata SU650 240Gb SATA III + UGreen Case US221)
     
